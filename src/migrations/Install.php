@@ -15,11 +15,10 @@ class Install extends Migration
      */
     public function safeUp(): bool
     {
-        // Create table tryhackme_country
         $this->createTable('{{%text2mathml_formula}}', [
-            'id integer auto_increment primary key',
-            'elementId integer',
-            'formula text',
+            'id' => $this->primaryKey(),
+            'elementId' => $this->integer(),
+            'formula' => $this->text(),
         ]);
 
         // Add foreign key for element
